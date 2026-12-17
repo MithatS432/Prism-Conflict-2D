@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 650b9f1f0f65eb44cb2096437669a4a1, type: 3}
+  m_Name: SoldierShotgun
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Combat.WeaponDefinition
+  _displayName: Shotgun
+  _icon: {fileID: 0}
+  _projectiles:
+  - _legion: {fileID: 11400000, guid: b963dd19d2dba7649b00d1aad97596b7, type: 2}
+    _prefab: {fileID: 6251253630159604231, guid: e7eeb6543185cb64b9bbc30e7e8972cb, type: 3}
+  - _legion: {fileID: 11400000, guid: 5907d9409e8d1104aa40a596f3d82d8d, type: 2}
+    _prefab: {fileID: 803368176594184013, guid: 02e25f92bbb09cb4a86d9ffa08bb4f67, type: 3}
+  - _legion: {fileID: 11400000, guid: 000a150f084602241874ef27d5647d14, type: 2}
+    _prefab: {fileID: 5058825925296560484, guid: 3098b4005340a8642b274b015e179fba, type: 3}
+  - _legion: {fileID: 11400000, guid: 49e29d19392547747bf2dc4fca8f1a06, type: 2}
+    _prefab: {fileID: 3015439077881807171, guid: 04baee88933ba294f930229743d71855, type: 3}
+  - _legion: {fileID: 11400000, guid: e9d283b922ca2934fb7009ca9c79cd8c, type: 2}
+    _prefab: {fileID: 8806428539428102637, guid: 99e1e31a61c36b646b084bc6c00b4c78, type: 3}
+  - _legion: {fileID: 11400000, guid: 460781ff22cbacd4f9d705e15a9de403, type: 2}
+    _prefab: {fileID: 3641623067914492974, guid: bc6e5172d7ab4714fb7faa1a066d092b, type: 3}
+  _projectileSpeed: 20
+  _projectileLifetime: 0.36
+  _projectileRadius: 0.08
+  _projectileScale: 0.4
+  _damage: 9
+  _damageType: 1
+  _damageStats: 1e000000
+  _criticalChance: 0.05
+  _criticalMultiplier: 1.5
+  _splashRadius: 0
+  _fireInterval: 0.9
+  _isAutomatic: 0
+  _pelletCount: 5
+  _spreadAngle: 28
+  _fireRateStats: 
+  _magazineSize: 5
+  _reserveAmmo: 0
+  _reloadTime: 1.8
+  _fireSound:
+    _clips:
+    - {fileID: 8300000, guid: f8b4ca380be8e8642b5fdba052baefe9, type: 3}
+    _volume: 0.35
+    _pitchRange: {x: 0.94, y: 1.06}
+  _reloadSound:
+    _clips:
+    - {fileID: 8300000, guid: a347cd6e003c1504793549345c8b0bff, type: 3}
+    _volume: 0.7
+    _pitchRange: {x: 0.94, y: 1.06}
+  _impactSound:
+    _clips:
+    - {fileID: 8300000, guid: e11a5a019377fbd4c81caa0adcb4c236, type: 3}
+    _volume: 0.2
+    _pitchRange: {x: 0.94, y: 1.06}
+  _muzzleEffect: {fileID: 0}
+  _impactEffect: {fileID: 0}

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 650b9f1f0f65eb44cb2096437669a4a1, type: 3}
+  m_Name: SoldierSMG
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Combat.WeaponDefinition
+  _displayName: SMG
+  _icon: {fileID: 0}
+  _projectiles:
+  - _legion: {fileID: 11400000, guid: b963dd19d2dba7649b00d1aad97596b7, type: 2}
+    _prefab: {fileID: 7690216827492202217, guid: 59e4fc6c5e3d2a646917de640e98b5ef, type: 3}
+  - _legion: {fileID: 11400000, guid: 5907d9409e8d1104aa40a596f3d82d8d, type: 2}
+    _prefab: {fileID: 7568979737832746313, guid: 8f3adb1327491714e885e0d2250be4b1, type: 3}
+  - _legion: {fileID: 11400000, guid: 000a150f084602241874ef27d5647d14, type: 2}
+    _prefab: {fileID: 5806796723936933268, guid: e578d0268e3470747a5aaf563579ca70, type: 3}
+  - _legion: {fileID: 11400000, guid: 49e29d19392547747bf2dc4fca8f1a06, type: 2}
+    _prefab: {fileID: 1725512672987424194, guid: 97e6d605c30ce4a43b088c43ec45c78a, type: 3}
+  - _legion: {fileID: 11400000, guid: e9d283b922ca2934fb7009ca9c79cd8c, type: 2}
+    _prefab: {fileID: 3193460261585809684, guid: a12f53924f3db35498bd8ca185d13749, type: 3}
+  - _legion: {fileID: 11400000, guid: 460781ff22cbacd4f9d705e15a9de403, type: 2}
+    _prefab: {fileID: 3680995112023170673, guid: 2ce8d40ca80b59a459dc5688f75bf5f1, type: 3}
+  _projectileSpeed: 26
+  _projectileLifetime: 0.42
+  _projectileRadius: 0.07
+  _projectileScale: 0.25
+  _damage: 7
+  _damageType: 1
+  _damageStats: 1e000000
+  _criticalChance: 0.05
+  _criticalMultiplier: 1.5
+  _splashRadius: 0
+  _fireInterval: 0.12
+  _isAutomatic: 1
+  _pelletCount: 1
+  _spreadAngle: 9
+  _fireRateStats: 
+  _magazineSize: 25
+  _reserveAmmo: 0
+  _reloadTime: 1.6
+  _fireSound:
+    _clips:
+    - {fileID: 8300000, guid: d278b6952001d9f4cb40dd10fa008def, type: 3}
+    _volume: 0.3
+    _pitchRange: {x: 0.94, y: 1.06}
+  _reloadSound:
+    _clips:
+    - {fileID: 8300000, guid: 9c7e3dd8eeb48b2498547435d5435718, type: 3}
+    _volume: 0.7
+    _pitchRange: {x: 0.94, y: 1.06}
+  _impactSound:
+    _clips:
+    - {fileID: 8300000, guid: e11a5a019377fbd4c81caa0adcb4c236, type: 3}
+    _volume: 0.15
+    _pitchRange: {x: 0.94, y: 1.06}
+  _muzzleEffect: {fileID: 0}
+  _impactEffect: {fileID: 0}

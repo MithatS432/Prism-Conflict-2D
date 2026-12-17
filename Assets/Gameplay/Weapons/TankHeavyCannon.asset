@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 650b9f1f0f65eb44cb2096437669a4a1, type: 3}
+  m_Name: TankHeavyCannon
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Combat.WeaponDefinition
+  _displayName: Heavy Cannon
+  _icon: {fileID: 0}
+  _projectiles:
+  - _legion: {fileID: 11400000, guid: b963dd19d2dba7649b00d1aad97596b7, type: 2}
+    _prefab: {fileID: 4891199108599648494, guid: efee18d3614c6e140b0da18b0c954a99, type: 3}
+  - _legion: {fileID: 11400000, guid: 5907d9409e8d1104aa40a596f3d82d8d, type: 2}
+    _prefab: {fileID: 5920978271776497738, guid: 86a7b34883f9b4f40ae676b0e375240f, type: 3}
+  - _legion: {fileID: 11400000, guid: 000a150f084602241874ef27d5647d14, type: 2}
+    _prefab: {fileID: 7173301793787182958, guid: 1245036b2bbe4ea4ca52c581a3654139, type: 3}
+  - _legion: {fileID: 11400000, guid: 49e29d19392547747bf2dc4fca8f1a06, type: 2}
+    _prefab: {fileID: 2626812435163003155, guid: e8fbb3b55850dd44a96a6d0a2913d3f5, type: 3}
+  - _legion: {fileID: 11400000, guid: e9d283b922ca2934fb7009ca9c79cd8c, type: 2}
+    _prefab: {fileID: 3677607427405044469, guid: 92bb68747f931654db2cfef089320050, type: 3}
+  - _legion: {fileID: 11400000, guid: 460781ff22cbacd4f9d705e15a9de403, type: 2}
+    _prefab: {fileID: 1679434850554283179, guid: da4908f2cc70f5c4da7818cd8c82faac, type: 3}
+  _projectileSpeed: 16
+  _projectileLifetime: 1
+  _projectileRadius: 0.25
+  _projectileScale: 0.4
+  _damage: 140
+  _damageType: 2
+  _damageStats: 23000000
+  _criticalChance: 0.05
+  _criticalMultiplier: 1.5
+  _splashRadius: 3.4
+  _fireInterval: 2.8
+  _isAutomatic: 1
+  _pelletCount: 1
+  _spreadAngle: 1.5
+  _fireRateStats: 48000000
+  _magazineSize: 0
+  _reserveAmmo: 0
+  _reloadTime: 0
+  _fireSound:
+    _clips:
+    - {fileID: 8300000, guid: bb2e2714f962491428dcb0b38598b251, type: 3}
+    _volume: 0.7
+    _pitchRange: {x: 0.94, y: 1.06}
+  _reloadSound:
+    _clips: []
+    _volume: 0.7
+    _pitchRange: {x: 0.94, y: 1.06}
+  _impactSound:
+    _clips:
+    - {fileID: 8300000, guid: 986d6b30567e30e428f3f21373fe45ca, type: 3}
+    _volume: 0.6
+    _pitchRange: {x: 0.94, y: 1.06}
+  _muzzleEffect: {fileID: 0}
+  _impactEffect: {fileID: 8917398908566785764, guid: 265bdd7bf0db50949bba63df2261053b, type: 3}

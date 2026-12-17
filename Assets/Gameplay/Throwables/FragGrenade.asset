@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5516516e00079034badc63b1f61af68b, type: 3}
+  m_Name: FragGrenade
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Combat.FragGrenadeDefinition
+  _displayName: Grenade
+  _icon: {fileID: 1572684711, guid: 1bdb5dbe589c9f340a8c11236feed46e, type: 3}
+  _prefab: {fileID: 8967848352510825495, guid: 4de738597b2f55d4687aae64252dcdd3, type: 3}
+  _startingCount: 3
+  _throwSpeed: 14
+  _maxThrowDistance: 11
+  _fuseTime: 1.2
+  _cooldown: 0.8
+  _radius: 3.5
+  _throwSound:
+    _clips:
+    - {fileID: 8300000, guid: cc6699269b4c1d44ea1e860518b9bb73, type: 3}
+    _volume: 0.5
+    _pitchRange: {x: 0.94, y: 1.06}
+  _detonationSound:
+    _clips:
+    - {fileID: 8300000, guid: 1fd31868d68903d4f9e2c4a3b7ef98f3, type: 3}
+    _volume: 0.8
+    _pitchRange: {x: 0.94, y: 1.06}
+  _detonationEffect: {fileID: 2092583930705543264, guid: 99ed2f76094148344a69181746b50afe, type: 3}
+  _damage: 110
+  _edgeDamageFraction: 0.3

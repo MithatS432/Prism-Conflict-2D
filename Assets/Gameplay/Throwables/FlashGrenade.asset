@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55dc3d7fd2087ec46a2d643a40a4dad9, type: 3}
+  m_Name: FlashGrenade
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Combat.FlashGrenadeDefinition
+  _displayName: Flash Grenade
+  _icon: {fileID: 205390207, guid: 1bdb5dbe589c9f340a8c11236feed46e, type: 3}
+  _prefab: {fileID: 7595904838997844379, guid: 1338c81b521b0c94a83cadb9cb881934, type: 3}
+  _startingCount: 2
+  _throwSpeed: 14
+  _maxThrowDistance: 11
+  _fuseTime: 1
+  _cooldown: 0.8
+  _radius: 5
+  _throwSound:
+    _clips:
+    - {fileID: 8300000, guid: cc6699269b4c1d44ea1e860518b9bb73, type: 3}
+    _volume: 0.5
+    _pitchRange: {x: 0.94, y: 1.06}
+  _detonationSound:
+    _clips:
+    - {fileID: 8300000, guid: 49ecc46e8ac87d94a84f2a6f4ffdd266, type: 3}
+    _volume: 0.8
+    _pitchRange: {x: 0.94, y: 1.06}
+  _detonationEffect: {fileID: 5806617422227672380, guid: bf39dd4cf51d1ef489973eb746bed9c2, type: 3}
+  _blindDuration: 3.5
+  _blindsAllies: 1

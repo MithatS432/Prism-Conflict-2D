@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a9ea5561cda632d4f8a6386ce56940ca, type: 3}
+  m_Name: SmokeGrenade
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Combat.SmokeGrenadeDefinition
+  _displayName: Smoke Bomb
+  _icon: {fileID: 46839095, guid: 1bdb5dbe589c9f340a8c11236feed46e, type: 3}
+  _prefab: {fileID: 3013437390838353359, guid: 1dfe89f6116b93d4fabc924d3aac0912, type: 3}
+  _startingCount: 2
+  _throwSpeed: 14
+  _maxThrowDistance: 11
+  _fuseTime: 1
+  _cooldown: 0.8
+  _radius: 5
+  _throwSound:
+    _clips:
+    - {fileID: 8300000, guid: cc6699269b4c1d44ea1e860518b9bb73, type: 3}
+    _volume: 0.5
+    _pitchRange: {x: 0.94, y: 1.06}
+  _detonationSound:
+    _clips:
+    - {fileID: 8300000, guid: 76e5a4b3bf93ca74aa686a489852590d, type: 3}
+    _volume: 0.7
+    _pitchRange: {x: 0.94, y: 1.06}
+  _detonationEffect: {fileID: 0}
+  _duration: 9
+  _cloudEffect: {fileID: 7853859681989876731, guid: ac37ebba4ecfc944ba92dd5107133139, type: 3}
+  _cloudEffectRadius: 1
+  _fallbackSprite: {fileID: 10913, guid: 0000000000000000f000000000000000, type: 0}
+  _fallbackColor: {r: 0.78, g: 0.78, b: 0.8, a: 0.7}

@@ -1,0 +1,64 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Grenade
+  - Smokebomb
+  - Flashbomb
+  - A
+  - B
+  - C
+  - D
+  - E
+  - Object
+  - Brick
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Obstacle
+  - Water
+  - UI
+  - Bombs
+  - Red
+  - Blue
+  - Green
+  - Yellow
+  - Purple
+  - Orange
+  - MiniMap
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Players
+    uniqueID: 3123746559
+    locked: 0
+  - name: Ammo
+    uniqueID: 2210426551
+    locked: 0
+  - name: Bombs
+    uniqueID: 2498151389
+    locked: 0
+  m_RenderingLayers:
+  - Default

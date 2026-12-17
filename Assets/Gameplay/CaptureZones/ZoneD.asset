@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b41c32b7d902e643a54572fabf3d039, type: 3}
+  m_Name: ZoneD
+  m_EditorClassIdentifier: Assembly-CSharp::PrismConflict.Zones.CaptureZoneDefinition
+  _displayName: Zone D
+  _rewards:
+  - _stat: 60
+    _kind: 1
+    _value: 25
+  - _stat: 20
+    _kind: 0
+    _value: 30
+  _captureDuration: 8
+  _additionalUnitBonus: 0.25
+  _idleRecoveryRate: 0.1
